@@ -1,0 +1,76 @@
+state_code,state,operation_type,listings
+01,Aguascalientes,Venta,511
+01,Aguascalientes,Renta,214
+01,Aguascalientes,Venta y renta,2
+02,Baja California,Venta,1096
+02,Baja California,Renta,211
+02,Baja California,Venta y renta,6
+03,Baja California Sur,Venta,363
+03,Baja California Sur,Renta,11
+04,Campeche,Venta,97
+04,Campeche,Renta,70
+05,Coahuila,Venta,667
+05,Coahuila,Renta,369
+06,Colima,Venta,111
+06,Colima,Renta,25
+07,Chiapas,Venta,430
+07,Chiapas,Renta,155
+08,Chihuahua,Venta,15
+08,Chihuahua,Renta,10
+09,Ciudad de México,Venta,2609
+09,Ciudad de México,Renta,2474
+09,Ciudad de México,Venta y renta,14
+10,Durango,Venta,360
+10,Durango,Renta,92
+11,Guanajuato,Venta,906
+11,Guanajuato,Renta,453
+12,Guerrero,Venta,387
+12,Guerrero,Renta,48
+13,Hidalgo,Venta,78
+13,Hidalgo,Renta,6
+14,Jalisco,Venta,370
+14,Jalisco,Renta,126
+14,Jalisco,Venta y renta,3
+15,Estado de México,Venta,1884
+15,Estado de México,Renta,854
+15,Estado de México,Venta y renta,1
+16,Michoacán,Venta,45
+16,Michoacán,Renta,19
+17,Morelos,Venta,241
+17,Morelos,Renta,22
+18,Nayarit,Venta,42
+18,Nayarit,Renta,1
+19,Nuevo León,Venta,296
+19,Nuevo León,Renta,84
+20,Oaxaca,Venta,392
+20,Oaxaca,Renta,105
+20,Oaxaca,Venta y renta,2
+21,Puebla,Venta,803
+21,Puebla,Renta,314
+22,Querétaro,Venta,3196
+22,Querétaro,Renta,885
+22,Querétaro,Venta y renta,2
+23,Quintana Roo,Venta,1350
+23,Quintana Roo,Renta,76
+23,Quintana Roo,Venta y renta,4
+24,San Luis Potosí,Venta,625
+24,San Luis Potosí,Renta,210
+25,Sinaloa,Venta,460
+25,Sinaloa,Renta,94
+26,Sonora,Venta,301
+26,Sonora,Renta,156
+26,Sonora,Venta y renta,1
+27,Tabasco,Venta,550
+27,Tabasco,Renta,289
+28,Tamaulipas,Venta,1797
+28,Tamaulipas,Renta,733
+28,Tamaulipas,Venta y renta,1
+29,Tlaxcala,Venta,24
+29,Tlaxcala,Renta,3
+30,Veracruz,Venta,437
+30,Veracruz,Renta,81
+31,Yucatán,Venta,893
+31,Yucatán,Renta,151
+32,Zacatecas,Venta,4
+32,Zacatecas,Renta,1
+,Not stated,Not stated,1
