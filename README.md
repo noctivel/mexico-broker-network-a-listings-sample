@@ -4,7 +4,7 @@
 
 These are listing records of the network, not a list of current offers; closed records are among them.
 
-**Full dataset:** the complete file sold at noctivel.com has 32,440 listing records, including closed ones and the ones that carry a do-not-show signal in the source (those are flagged); CSV and Parquet, with README and data dictionary. [Details and purchase](https://noctivel.com/en/datos/?utm_source=github&utm_medium=dataset&utm_campaign=mexico-broker-network-a-listings-sample)
+**Full dataset:** the complete file has 32,440 listing records, including closed ones and the ones that carry a do-not-show signal in the source (those are flagged); CSV and Parquet, with README and data dictionary. Full file: see [noctivel.com/en/datos/](https://noctivel.com/en/datos/?utm_source=github&utm_medium=dataset&utm_campaign=mexico-broker-network-a-listings-sample) or write to contacto@noctivel.com
 
 ## What is in this dataset
 
