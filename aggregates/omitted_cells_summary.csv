@@ -1,0 +1,3 @@
+file,cells_published,cells_left_out,rows_in_published_cells,rows_in_left_out_cells,rows_counted
+prices_by_state_municipality_type_operation.csv,468,2005,24878,4841,29719
+prices_by_month_state_type_operation.csv,567,8745,11863,17854,29717
