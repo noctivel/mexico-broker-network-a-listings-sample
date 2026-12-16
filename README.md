@@ -8,6 +8,8 @@ These are listing records of the network, not a list of current offers; closed r
 
 **Full dataset:** the complete file has 32,440 listing records, including closed ones and the ones that carry a do-not-show signal in the source (those are flagged); CSV and Parquet, with README and data dictionary. Full file: see [noctivel.com/en/datos/](https://noctivel.com/en/datos/?utm_source=github&utm_medium=dataset&utm_campaign=mexico-broker-network-a-listings-sample) or write to contacto@noctivel.com
 
+**Buy the full file online:** [https://noctivel.gumroad.com/l/broker-network-red-a](https://noctivel.gumroad.com/l/broker-network-red-a)
+
 ## What is in this dataset
 
 | File | What it is |
